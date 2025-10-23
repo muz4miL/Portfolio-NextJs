@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1">
+      <stop offset="0" stop-color="#7c3aed"/>
+      <stop offset="1" stop-color="#00c6fb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#0a0a0a"/>
+  <rect x="40" y="40" width="1120" height="550" rx="24" fill="url(#g)" opacity="0.12"/>
+  <text x="80" y="220" fill="#fff" font-family="Manrope, system-ui, sans-serif" font-size="56" font-weight="700">Muzamil Shiraz</text>
+  <text x="80" y="290" fill="#d1d5db" font-family="Manrope, system-ui, sans-serif" font-size="28">Frontend Developer &amp; UI Engineer</text>
+  <text x="80" y="520" fill="#f59e0b" font-family="Manrope, system-ui, sans-serif" font-size="20">muzamil.example.com</text>
+</svg>
